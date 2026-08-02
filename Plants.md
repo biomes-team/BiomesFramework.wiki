@@ -95,7 +95,7 @@ Using this `DefModExtension` also requires adding `<thingClass>BMT.BiomesPlant</
 ```
 
 
-### BiomesCore.DefModExtensions.PlantHarvestMemoryExtension
+### BiomesCore.DefModExtensions.PlantHarvestExtension
 
 Plants with this `DefModExtension` give the harvesting pawn a ThoughDef memory upon harvesting.
 
