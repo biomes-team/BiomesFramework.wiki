@@ -101,8 +101,17 @@ Plants with this `DefModExtension` give the harvesting pawn a ThoughDef memory u
 
 ```xml
 <modExtensions>
-	<li Class="BiomesCore.DefModExtensions.PlantHarvestMemoryExtension">
+	<li Class="BiomesCore.DefModExtensions.PlantHarvestExtension">
 		<memory>AteWithoutTable</memory>
+		<extraHarvests>
+			<li>
+				<harvestedThingDef>Wood</harvestedThingDef>
+				<harvestYield>5</harvestYield>
+				<harvestChance>0.7</harvestChance>
+				<harvestMinGrowth>0.5</harvestMinGrowth>
+				<minSkillLevel>0</minSkillLevel>
+			</li>
+		</extraHarvests>
 	</li>
 </modExtensions>
 ```
